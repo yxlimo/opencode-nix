@@ -1,17 +1,17 @@
 {
-  "version": "2.6.5",
+  "version": "2.6.6",
   "platforms": {
     "x86_64-linux": {
       "package": "@opencode/cli-linux-x64",
       "tarball": "cli-linux-x64",
-      "version": "2.6.5",
-      "hash": "sha256-dJ78QB01OqRaZLhg/yh8vjqwGF/SzBnGrVEA+N0KZhg="
+      "version": "2.6.6",
+      "hash": "sha256-lSOlWc6u3wR548QeSrnB411K2Xm2PZOJJm6aGwZGOKU="
     },
     "aarch64-linux": {
       "package": "@opencode/cli-linux-arm64",
       "tarball": "cli-linux-arm64",
-      "version": "2.6.5",
-      "hash": "sha256-lZmCHAXbnGi5ds2vw6khZboqMRMU+ovObnBClpgORsE="
+      "version": "2.6.6",
+      "hash": "sha256-xQFpVAn0FQvLJtSvSsooaSeFwJJ8w6k6KcDB7rC6K0Q="
     }
   }
 }
